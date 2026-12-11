@@ -36,6 +36,12 @@ namespace Ean13Barcode
             Console.WriteLine();
             Console.WriteLine("Image saved to: " + Path.GetFullPath(outputPath));
             Console.WriteLine("The file is named ean13.png. A new run will replace it.");
+            Console.Write("Print on LC24-200 (LPT3)? (y/n): ");
+            if (Console.ReadLine() == "y")
+            {
+                Lc24Printer.Print(pattern);
+                Console.WriteLine("Data sent to LPT3.");
+            }
             WaitForKey();
         }
 

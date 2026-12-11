@@ -36,6 +36,7 @@
     <Reference Include="System.Drawing" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Lc24Printer.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Ean13Encoder.cs" />
     <Compile Include="BarcodeRenderer.cs" />
